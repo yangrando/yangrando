@@ -31,7 +31,6 @@ I focus on:
 - Clear separation of concerns
 - Business-driven product decisions
 
-I believe great software is not just about code — it's about delivering value efficiently and sustainably.
 
 ---
 
@@ -92,7 +91,7 @@ iOS application using AI to identify food within meals, currently evolving towar
 
 ## 📫 Let's Connect
 
-- LinkedIn: [Your LinkedIn]
+- LinkedIn: https://www.linkedin.com/in/yangrando/
 - Email: yangrando@gmail.com
 - Location: Brazil (Open to international opportunities)
 
