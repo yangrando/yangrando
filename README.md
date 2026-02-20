@@ -41,10 +41,12 @@ I believe great software is not just about code — it's about delivering value 
 - Flutter
 - Swift (iOS)
 - Kotlin (Android)
-- Firebase
-- RevenueCat
+- Firebase (Auth, Firestore, Functions, Reports)
+- REST API Integration
+- Riverpod / GetX / MobX
 
 ### Backend & Fullstack
+- Python
 - Node.js
 - Java
 - Angular
